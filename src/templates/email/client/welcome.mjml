@@ -1,0 +1,232 @@
+<mjml>
+  <mj-head>
+    <mj-title>Bienvenue chez RelayOps</mj-title>
+    <mj-preview>Votre configuration RelayOps a bien été reçue.</mj-preview>
+
+    <mj-attributes>
+      <mj-all font-family="Inter, Arial, sans-serif" />
+      <mj-text color="#0f172a" font-size="15px" line-height="1.75" />
+      <mj-button
+        background-color="#16a34a"
+        color="#ffffff"
+        font-size="15px"
+        font-weight="700"
+        border-radius="12px"
+        inner-padding="14px 22px"
+      />
+      <mj-section padding="0" />
+      <mj-column padding="0" />
+    </mj-attributes>
+
+    <mj-style inline="inline">
+      .hero-title div {
+        font-size: 32px !important;
+        line-height: 1.08 !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.03em !important;
+      }
+
+      .section-title div {
+        font-size: 18px !important;
+        font-weight: 800 !important;
+        color: #0f172a !important;
+      }
+
+      .soft-text div {
+        color: #64748b !important;
+      }
+
+      .metric-value div {
+        font-size: 24px !important;
+        line-height: 1 !important;
+        font-weight: 800 !important;
+        color: #22c55e !important;
+      }
+
+      .metric-label div {
+        font-size: 11px !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0.08em !important;
+        color: #94a3b8 !important;
+      }
+    </mj-style>
+  </mj-head>
+
+  <mj-body background-color="#f8fafc">
+    <mj-wrapper padding="24px 16px">
+      <mj-section
+        background-color="#0b1220"
+        border-radius="28px 28px 0 0"
+        padding="28px 28px 20px"
+      >
+        <mj-column>
+          <mj-image
+            src="{{brand_logo_url}}"
+            alt="RelayOps"
+            width="136px"
+            align="left"
+            padding="0 0 18px"
+          />
+
+          <mj-text
+            color="#4ade80"
+            font-size="12px"
+            font-weight="700"
+            text-transform="uppercase"
+            letter-spacing="0.10em"
+            padding="0 0 10px"
+          >
+            RelayOps Cockpit
+          </mj-text>
+
+          <mj-text css-class="hero-title" color="#ffffff" padding="0 0 14px">
+            Bienvenue chez RelayOps
+          </mj-text>
+
+          <mj-text color="#dbe5ee" padding="0 0 18px">
+            Bonjour {{owner_name}},<br />
+            nous avons bien reçu la configuration initiale de
+            <strong>{{company_name}}</strong>. Votre espace est en cours de préparation
+            pour un démarrage plus structuré, plus visible et plus rapide sur le terrain.
+          </mj-text>
+
+          <mj-button href="{{cockpit_url}}">
+            Continuer dans le cockpit
+          </mj-button>
+        </mj-column>
+      </mj-section>
+
+      <mj-section background-color="#ffffff" padding="24px 28px 8px">
+        <mj-column>
+          <mj-text css-class="section-title" padding="0 0 10px">
+            Ce que nous avons bien reçu
+          </mj-text>
+          <mj-text css-class="soft-text" padding="0 0 18px">
+            Voici le résumé de votre demande de configuration.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section background-color="#ffffff" padding="0 20px 12px">
+        <mj-column width="45%" background-color="#f8fafc" padding="16px" border-radius="18px">
+          <mj-text css-class="metric-value" align="center" padding="0 0 6px">
+            {{agents_count}}
+          </mj-text>
+          <mj-text css-class="metric-label" align="center" padding="0">
+            Agents
+          </mj-text>
+        </mj-column>
+
+        <mj-column width="10%" padding="0"></mj-column>
+
+        <mj-column width="45%" background-color="#f8fafc" padding="16px" border-radius="18px">
+          <mj-text css-class="metric-value" align="center" padding="0 0 6px">
+            {{zones_count}}
+          </mj-text>
+          <mj-text css-class="metric-label" align="center" padding="0">
+            Zones
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section background-color="#ffffff" padding="0 28px 8px">
+        <mj-column>
+          <mj-table>
+            <tr>
+              <td style="padding:10px 0;color:#64748b;font-size:14px;">Secteur</td>
+              <td style="padding:10px 0;color:#0f172a;font-size:14px;font-weight:700;text-align:right;">
+                {{sector}}
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:10px 0;color:#64748b;font-size:14px;">Responsable</td>
+              <td style="padding:10px 0;color:#0f172a;font-size:14px;font-weight:700;text-align:right;">
+                {{owner_name}}
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:10px 0;color:#64748b;font-size:14px;">Email</td>
+              <td style="padding:10px 0;color:#0f172a;font-size:14px;font-weight:700;text-align:right;">
+                {{email}}
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:10px 0;color:#64748b;font-size:14px;">Espace visé</td>
+              <td style="padding:10px 0;color:#0f172a;font-size:14px;font-weight:700;text-align:right;">
+                {{workspace_name}}
+              </td>
+            </tr>
+          </mj-table>
+        </mj-column>
+      </mj-section>
+
+      <mj-section background-color="#ffffff" padding="12px 28px 8px">
+        <mj-column
+          background-color="#f0fdf4"
+          border="1px solid #bbf7d0"
+          border-radius="20px"
+          padding="18px"
+        >
+          <mj-text
+            color="#166534"
+            font-size="13px"
+            font-weight="700"
+            text-transform="uppercase"
+            letter-spacing="0.08em"
+            padding="0 0 8px"
+          >
+            Prochaine étape
+          </mj-text>
+          <mj-text color="#166534" padding="0">
+            Vous pourrez maintenant choisir entre :
+            <strong> un plan détaillé </strong> ou
+            <strong> une phase pilote de 2 agents</strong>.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section background-color="#ffffff" padding="20px 28px 10px">
+        <mj-column>
+          <mj-text css-class="section-title" padding="0 0 10px">
+            Pourquoi RelayOps
+          </mj-text>
+          <mj-text css-class="soft-text" padding="0 0 8px">
+            RelayOps aide les organisations terrain à mieux piloter leurs agents, structurer
+            les opérations et garder une visibilité claire, même dans des environnements à faible connectivité.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section background-color="#ffffff" padding="0 28px 22px">
+        <mj-column>
+          <mj-text color="#0f172a" font-size="14px" line-height="1.8" padding="0">
+            • Vue réseau centralisée<br />
+            • Suivi agents et zones<br />
+            • Offline-first<br />
+            • Données plus visibles pour décider plus vite
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section
+        background-color="#f8fafc"
+        padding="18px 28px 28px"
+        border-radius="0 0 28px 28px"
+      >
+        <mj-column>
+          <mj-text color="#64748b" font-size="13px" padding="0 0 12px">
+            Besoin d’un échange rapide avec notre équipe ?
+          </mj-text>
+
+          <mj-button background-color="#0f172a" href="mailto:contact@relayops.africa">
+            Contacter l’équipe RelayOps
+          </mj-button>
+
+          <mj-text color="#94a3b8" font-size="12px" align="center" padding="16px 0 0">
+            © 2026 RelayOps — La plateforme de gestion des opérations terrain.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+  </mj-body>
+</mjml>
